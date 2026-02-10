@@ -1,0 +1,144 @@
+.navbar {
+    display: flex;
+    height: 55px;
+    justify-content: space-between;
+    /* align-items: start; */
+
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(187, 186, 186);
+
+    position: fixed;
+    background-color: white;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 200;
+
+}
+
+.left-menu {
+    display: flex;
+    width: 180px;
+    align-items: center;
+    justify-content: left;
+    margin-left: 20px;
+}
+
+.hamburger-menu {
+    height: 24px;
+    margin-right: 20px;
+    margin-left: 10px;
+}
+
+.youtube-logo {
+    height: 24px;
+    margin-right: 20px;
+}
+
+.middle-menu {
+    flex: 1;
+    display: flex;
+    max-width: 500px;
+    /* align-items: center; */
+}
+
+#search-bar {
+    flex: 1;
+    height: 40px;
+    border: solid 1px rgb(134, 133, 133) box-shadow: inset 2px 3px 5px rgba(0, 0, 0, 0.05);
+}
+
+#search-bar::placeholder {
+    font-size: 18px;
+}
+
+.search-button {
+    width: 74px;
+    border: solid 1px rgb(214, 213, 213);
+    height: 50px;
+    margin-left: -1px;
+    margin-right: 20px;
+}
+
+.search-icon {
+    height: 24px;
+}
+
+.voice-search-button {
+    height: 40px;
+    width: 40px;
+    border: none;
+    border-radius: 100px;
+}
+
+.voice-search-icon {
+    height: 24px;
+}
+
+.right-menu {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.upload {
+    height: 24px;
+}
+
+.youtube-apps {
+    height: 24px;
+}
+
+.notifications {
+    height: 24px;
+}
+
+.current-picture {
+    height: 32px;
+    border-radius: 16px;
+}
+
+/* hover effect */
+.button-cover-search,
+.button-cover-voice-search {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-cover-search .tooltip,
+.button-cover-upload .tooltip,
+.button-cover-youtube-apps .tooltip,
+.button-cover-notifications .tooltip,
+.button-cover-voice-search .tooltip {
+    position: absolute;
+    bottom: -30px;
+    background-color: rgb(122, 120, 120);
+    color: white;
+    font-size: 16px;
+    white-space: nowrap;
+    padding: 5px 10px;
+    border-radius: 2px;
+    opacity: 0;
+}
+
+.button-cover-search:hover .tooltip,
+.button-cover-upload:hover .tooltip,
+.button-cover-notifications:hover .tooltip,
+.button-cover-youtube-apps:hover .tooltip,
+.button-cover-voice-search:hover .tooltip {
+    opacity: 1;
+}
+
+.button-cover-upload,
+.button-cover-notifications,
+.button-cover-youtube-apps {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

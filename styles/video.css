@@ -1,0 +1,43 @@
+.thumbnail-video {
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.video-author,
+.video-start {
+    color: gray;
+    font-size: 14px;
+
+}
+
+.video-author {
+    margin-bottom: 5px;
+    color: gray;
+    margin-top: 10px;
+}
+
+#profile-picture {
+    width: 50px;
+    border-radius: 100px;
+    vertical-align: top;
+    margin-right: 10px;
+}
+
+.display-cover-text {
+    grid-template-columns: 50px 1fr;
+    column-gap: 20px;
+}
+
+.thumbnail-row {
+    width: 100%;
+}
+
+.thumbnail {
+    width: 100%;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px
+}
